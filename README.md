@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="./banner.svg" width="100%" alt="Aadil Nabi — post-quantum and data security" />
+  <a href="https://aadilnabi.com">
+    <img src="./banner.svg" width="100%" alt="Aadil Nabi — post-quantum and data security" />
+  </a>
 </p>
 
 ### Lead Professional Services Consultant @ Thales · Noida, India
